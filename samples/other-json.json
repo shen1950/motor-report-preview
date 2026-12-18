@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "requestId": "sample-other-json",
+  "instanceId": "sample-other-json",
+  "revision": 1,
+  "contribution": "file-preview",
+  "state": "complete",
+  "content": {
+    "contribution": "file-preview",
+    "file": {
+      "id": "sample-other-json",
+      "kind": "file",
+      "name": "other_config.json",
+      "extension": "json",
+      "mimeType": "application/json",
+      "size": 189
+    },
+    "preview": {
+      "format": "text"
+    }
+  },
+  "context": {
+    "locale": "zh-CN",
+    "theme": {
+      "mode": "light",
+      "tokens": {
+        "background": "#ffffff",
+        "foreground": "#17212b",
+        "muted": "#f3f5f8",
+        "mutedForeground": "#5b6673",
+        "border": "#dbe1e8",
+        "primary": "#0b6bcb",
+        "danger": "#c0392b"
+      }
+    },
+    "viewport": {
+      "width": 720,
+      "height": 640
+    },
+    "capabilities": [
+      {
+        "name": "files.metadata",
+        "limits": {
+          "callsPerMinute": 30
+        }
+      },
+      {
+        "name": "files.read",
+        "limits": {
+          "bytesPerRequest": 65536,
+          "callsPerMinute": 120
+        }
+      }
+    ],
+    "correlationId": "sample-other-json"
+  }
+}

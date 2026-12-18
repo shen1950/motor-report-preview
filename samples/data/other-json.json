@@ -1,0 +1,6 @@
+{
+  "name": "demo-tool-config",
+  "version": "1.2.0",
+  "features": ["startup-check", "data-export"],
+  "note": "这不是电机诊断结果，用于演示非诊断 JSON 的降级提示"
+}

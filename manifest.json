@@ -1,0 +1,57 @@
+{
+  "$schema": "@dp-bohrium/widget-sdk/schemas/widget-plugin-manifest.schema.json",
+  "name": "motor-report-preview",
+  "version": "0.1.0",
+  "displayName": "电机诊断报告预览",
+  "description": "把 motor-test-diagnostics 产出的诊断结果 JSON 渲染为中文可视化报告：概览指标、频谱/包络峰值图表、候选故障证据卡片、未评估项与局限声明。对非诊断 JSON、旧版或缺失字段结果友好降级。",
+  "entry": "src/widget.ts",
+  "activationEvents": [
+    "workspace-file-opened"
+  ],
+  "contributes": {
+    "widget": {
+      "type": "file-preview",
+      "extensions": [
+        "json"
+      ]
+    }
+  },
+  "capabilities": {
+    "files": {
+      "metadata": true,
+      "read": true
+    }
+  },
+  "samples": [
+    {
+      "id": "current-broken-bar",
+      "title": "电流：转子断条边频",
+      "request": "samples/current-broken-bar.json"
+    },
+    {
+      "id": "vibration-bpfo",
+      "title": "振动：轴承外圈包络谱",
+      "request": "samples/vibration-bpfo.json"
+    },
+    {
+      "id": "torque-6x",
+      "title": "转矩：6×/12× 电频率脉动",
+      "request": "samples/torque-6x.json"
+    },
+    {
+      "id": "fault-frequencies",
+      "title": "理论特征频率表",
+      "request": "samples/fault-frequencies.json"
+    },
+    {
+      "id": "error-result",
+      "title": "分析失败结果（status=error）",
+      "request": "samples/error-result.json"
+    },
+    {
+      "id": "other-json",
+      "title": "非诊断 JSON 降级",
+      "request": "samples/other-json.json"
+    }
+  ]
+}

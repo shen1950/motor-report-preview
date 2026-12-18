@@ -1,0 +1,7 @@
+{
+  "status": "error",
+  "tool": "motor-test-diagnostics/spectrum_analyze.py",
+  "error": "CSV 未提供 time 列时必须用 --fs 指定采样率",
+  "missing_inputs": ["--fs"],
+  "conflicts": []
+}

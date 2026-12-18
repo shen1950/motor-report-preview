@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "requestId": "sample-current-broken-bar",
+  "instanceId": "sample-current-broken-bar",
+  "revision": 1,
+  "contribution": "file-preview",
+  "state": "complete",
+  "content": {
+    "contribution": "file-preview",
+    "file": {
+      "id": "sample-current-broken-bar",
+      "kind": "file",
+      "name": "example_current_result.json",
+      "extension": "json",
+      "mimeType": "application/json",
+      "size": 18784
+    },
+    "preview": {
+      "format": "text"
+    }
+  },
+  "context": {
+    "locale": "zh-CN",
+    "theme": {
+      "mode": "light",
+      "tokens": {
+        "background": "#ffffff",
+        "foreground": "#17212b",
+        "muted": "#f3f5f8",
+        "mutedForeground": "#5b6673",
+        "border": "#dbe1e8",
+        "primary": "#0b6bcb",
+        "danger": "#c0392b"
+      }
+    },
+    "viewport": {
+      "width": 720,
+      "height": 640
+    },
+    "capabilities": [
+      {
+        "name": "files.metadata",
+        "limits": {
+          "callsPerMinute": 30
+        }
+      },
+      {
+        "name": "files.read",
+        "limits": {
+          "bytesPerRequest": 65536,
+          "callsPerMinute": 120
+        }
+      }
+    ],
+    "correlationId": "sample-current-broken-bar"
+  }
+}
